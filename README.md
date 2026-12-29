@@ -16,7 +16,7 @@ Net metering credited exported units against imported ones. Net billing buys exp
 
 ## Dataset
 
-- **Download:** [Raw data (Google Drive)](https://drive.google.com/file/d/1haQO70B37p_hG0gz_Fgl8JQEFPumaisi/view?usp=sharing)
+- **Download:** https://drive.google.com/file/d/1haQO70B37p_hG0gz_Fgl8JQEFPumaisi/view?usp=drive_link 
 - **Domain:** renewable energy and utilities
 - **Format:** 10 CSV files
 - **Period:** January 2025 to November 2026
